@@ -7,4 +7,5 @@ export default class ComposerMiddleware implements IPluginMiddleware<ComposerMid
     private fleetbaseClient;
     constructor(config: ComposerMiddlewareConfig, options: PluginOptions<ComposerMiddlewareConfig>);
     register_middlewares(app: Application, auth: IBasicAuth<ComposerMiddlewareConfig>, storage: IStorageManager<ComposerMiddlewareConfig>): void;
+    private unauthorized;
 }
